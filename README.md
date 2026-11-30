@@ -27,4 +27,4 @@ To keep your gameplay looking natural, you should always adjust your tracking pa
 ## Moving to Paid Access When Ready
 
 Once your 7-day trial concludes and you are satisfied with the performance, you can easily transition to paid access to maintain uninterrupted use. Upgrading unlocks all core updates and keeps your configuration active across game patches. Make sure to check back here regularly after major updates to download the latest patched build and keep your setup running without issues.
-        
+         
